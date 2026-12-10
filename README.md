@@ -33,9 +33,56 @@ Publish the website in the given URL.
 Figma
 
 ## CODE:
+```
+    <!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="box" ><div class="whatsapp-image" ></div></div>
+</body>
+</html>@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+* {
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0px;
+  min-height: 100%;
+}
+/* a blue color as a generic focus style */
+button:focus-visible {
+  outline: 2px solid #4a90e2 !important;
+  outline: -webkit-focus-ring-color auto 5px !important;
+}
+a {
+  text-decoration: none;
+}.box {
+  width: 799px;
+  height: 257px;
+}
 
+.box .whatsapp-image {
+  position: fixed;
+  top: -310px;
+  left: 405px;
+  width: 799px;
+  height: 257px;
+  aspect-ratio: 3.1;
+}
+```
 
 ## OUTPUT:
+
+<img width="670" height="772" alt="vijay jpg" src="https://github.com/user-attachments/assets/2e930db6-e1f6-45d6-b7c0-53837bd16964" />
+
+
+
 
 
 ## RESULT:
