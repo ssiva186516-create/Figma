@@ -1,5 +1,5 @@
 # Ex09 Event Registration Web Application
-## Date:
+## Date:10/12/2026
 
 ## AIM:
 To design, develop and deploy a web application for event registration.
@@ -77,7 +77,7 @@ a {
   aspect-ratio: 3.1;
 }
 ## OUTPUT:
-<img width="1032" height="720" alt="WhatsApp Image 2026-12-10 at 22 09 57" src="https://github.com/user-attachments/assets/8f4250c3-6143-47a5-a455-447eb1959dd3" />
+<img width="1032" height="720" alt="WhatsApp Image 2026-12-10 at 22 09 57" src="https://github.com/user-attachments/assets/9b33a930-dd3f-4117-841c-4154afdc293f" />
 
 
 ## RESULT:
