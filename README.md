@@ -79,7 +79,7 @@ a {
 
 ## OUTPUT:
 
-<img width="670" height="772" alt="vijay jpg" src="https://github.com/user-attachments/assets/2e930db6-e1f6-45d6-b7c0-53837bd16964" />
+<img width="999" height="738" alt="Screenshot (10)" src="https://github.com/user-attachments/assets/6aba1a79-4708-41bf-b5e4-518e7e012fa1" />
 
 
 
